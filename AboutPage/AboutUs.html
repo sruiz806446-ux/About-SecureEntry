@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About Us | SecureEntry</title>
+	<link rel="stylesheet" href="Style.css">
+	<script src="background-lines.js" defer></script>
+</head>
+<body id="top">
+	<div class="ambient-lines" aria-hidden="true"></div>
+	<header class="site-header">
+		<div class="header-inner">
+			<a class="brand" href="../index.html" aria-label="SecureEntry home">
+				<img src="Secure%20Entry%20Logo.png" alt="SecureEntry">
+			</a>
+			<nav aria-label="Main navigation">
+				<a href="AboutUs.html" aria-current="page">About Us</a>
+				<a href="OurApproach.html">Our Approach</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="content-page">
+		<p class="eyebrow"><span aria-hidden="true"></span> Get to know us</p>
+		<h1>About <span>Us</span></h1>
+		<p class="content-lead">SecureEntry is a browser-based access-control dashboard for monitoring and managing entry through a secured door, such as a home's or small facility's front door.</p>
+
+		<section class="about-overview" aria-labelledby="overview-title">
+			<h2 id="overview-title">A clear view of the access system.</h2>
+			<p>Door status, people, RFID cards, activity, notifications, and system health come together in one interface, helping an authorized administrator understand what the system is doing and respond when needed.</p>
+		</section>
+
+		<section class="about-feature-grid" aria-label="Dashboard features">
+			<article class="about-feature-card">
+				<h3>Door and system status</h3>
+				<p>See whether the door is locked or unlocked and, when connected, reflect the controller's reported state. Administrators can request a lock or temporary unlock, with an automatic relock timer intended to secure the door again. Status indicators also cover the ESP32 and other components.</p>
+			</article>
+			<article class="about-feature-card">
+				<h3>People and RFID cards</h3>
+				<p>Maintain a user list with access levels and status, and associate RFID card records with users to keep the access information together.</p>
+			</article>
+			<article class="about-feature-card">
+				<h3>Activity, alerts, and NOVA</h3>
+				<p>Activity and audit views are intended to show door operations and other recorded events. Notifications highlight changes such as an unlock. NOVA offers a conversational way to ask about users, cards, door status, activity, and alerts, and can request confirmation for supported door actions.</p>
+			</article>
+		</section>
+
+		<section class="about-overview" aria-labelledby="goal-title">
+			<h2 id="goal-title">Designed to make access easier to understand.</h2>
+			<p>The goal is to show who and what is represented in the system, make the reported door and controller condition clear, and keep door-control requests deliberate and visible.</p>
+		</section>
+
+		<section class="prototype-note" aria-labelledby="prototype-title">
+			<p class="placeholder-label">PROTOTYPE STATUS</p>
+			<h2 id="prototype-title">A demonstration, not production-ready access control.</h2>
+			<p>The current JavaScript is a prototype: it includes a fixed demo login, stores much of the dashboard information in the visitor's browser, and communicates directly with a hard-coded ESP32 address. These implementation details do not establish that the application provides secure, production-ready access control.</p>
+		</section>
+	</main>
+
+	<footer>
+		<p>SecureEntry <span aria-hidden="true">·</span> Secure, simple access.</p>
+		<a href="../index.html">Back to home ↑</a>
+	</footer>
+</body>
+</html>
