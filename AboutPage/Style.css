@@ -1,0 +1,99 @@
+/* =========================================
+SECURE ENTRY
+Premium Black + Gold Theme
+========================================= */
+
+:root {
+--bg: #090909;
+--bg-secondary: #0f0f10;
+
+--panel: #151516;
+--panel-light: #1c1c1e;
+--panel-hover: #222224;
+
+--border: #303034;
+--border-light: #3b3b40;
+
+--text: #f5f1e8;
+--muted: #aaa49a;
+--muted-dark: #77736c;
+
+--gold: #d4a63a;
+--gold-light: #f3c95f;
+--gold-bright: #ffd96a;
+--gold-dark: #9b7020;
+
+--green: #22c55e;
+--red: #ef4444;
+
+--sidebar-width: 250px;
+}
+
+/* =========================================
+RESET
+========================================= */
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: var(--bg);
+color: var(--text);
+min-height: 100vh;
+overflow-x: hidden;
+}
+
+/* =========================================
+BACKGROUND
+========================================= */
+
+body::before {
+content: "";
+position: fixed;
+inset: 0;
+pointer-events: none;
+z-index: -2;
+
+background:
+linear-gradient(
+135deg,
+transparent 0%,
+transparent 65%,
+rgba(212, 166, 58, 0.035) 65%,
+rgba(212, 166, 58, 0.035) 66%,
+transparent 66%
+),
+linear-gradient(
+315deg,
+transparent 0%,
+transparent 78%,
+rgba(212, 166, 58, 0.025) 78%,
+rgba(212, 166, 58, 0.025) 79%,
+transparent 79%
+);
+}
+
+/* Subtle gold corner decoration */
+
+body::after {
+content: "";
+position: fixed;
+width: 420px;
+height: 420px;
+right: -220px;
+bottom: -220px;
+
+border: 1px solid rgba(212, 166, 58, 0.12);
+transform: rotate(45deg);
+
+pointer-events: none;
+z-index: -1;
+}
